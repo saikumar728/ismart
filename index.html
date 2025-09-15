@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="iSmart">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="isowhiz_KID_FAVCON.png"/>
+
+  <title>iSmart</title>
+  <link rel="manifest" href="manifest.json">
+  <!-- Firebase core -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+
+  <!-- Firebase services you need -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-storage-compat.js"></script>
+
+</head>
+<body>
+<script>
+  // Firebase config matching your firebase_options.dart web configuration
+  var firebaseConfig = {
+    apiKey: "AIzaSyCJY-bTuHYqnDVfYFkXtcNzGiB_pngqpew",
+    authDomain: "stageismart.isowhiz.in",
+    projectId: "ismart-e24a9",
+    storageBucket: "ismart-e24a9.appspot.com",
+    messagingSenderId: "378609565359",
+    appId: "1:378609565359:web:0aefbc440ac4ea88a9de5a",
+    measurementId: "G-Q3G9J24DL3"
+  };
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <script src="flutter_bootstrap.js" async></script>
+  <script type="text/javascript">
+    window.flutterWebRenderer = "html";
+  </script>
+</body>
+</html>
